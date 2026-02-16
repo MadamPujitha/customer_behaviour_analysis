@@ -11,7 +11,7 @@ The goal of this analysis is to understand how different customer groups behave,
 
 Power BI – Interactive dashboards and reports
 
-Python / Pandas (optional) – Data cleaning & preprocessing
+Python / Pandas  – Data cleaning & preprocessing
 
 Excel/CSV Dataset – Raw customer data
 
